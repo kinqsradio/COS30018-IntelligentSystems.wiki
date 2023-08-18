@@ -1,1 +1,1 @@
-Welcome to the COS30018-IntelligentSystems wiki!
+Task B.1 - Setup: 
